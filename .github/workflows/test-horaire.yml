@@ -1,0 +1,25 @@
+
+name: Test planification GitHub
+
+on:
+  schedule:
+    - cron: "13 * * * *"
+      timezone: "Europe/Paris"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Hello World
+        run: |
+          echo "HELLO WORLD !"
+          echo "Date UTC :"
+          date -u
+          echo "Date Paris :"
+          TZ=Europe/Paris date
+          echo "Le planificateur GitHub fonctionne !"
