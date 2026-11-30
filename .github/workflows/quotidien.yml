@@ -3,7 +3,7 @@ name: Actualisation des invités de Quotidien
 
 on:
   schedule:
-    - cron: "37 17,18 * * 1-5"
+    - cron: "39 17,18 * * 1-5"
       timezone: "Europe/Paris"
   workflow_dispatch:
 
